@@ -65,7 +65,7 @@
                     "open_issues": 2,
                     "owner": "AmberELEC",
                     "repo": "AmberELEC",
-                    "stars": 1204,
+                    "stars": 1206,
                     "topics": [
                       "d007",
                       "emulation",
@@ -105,7 +105,7 @@
                     "open_issues": 1,
                     "owner": "JustEnoughLinuxOS",
                     "repo": "distribution",
-                    "stars": 944,
+                    "stars": 943,
                     "topics": [
                       "air",
                       "anbernic",
@@ -264,7 +264,7 @@
                 "open_issues": 160,
                 "owner": "TapiocaFox",
                 "repo": "Daijishou",
-                "stars": 2003,
+                "stars": 2004,
                 "topics": [
                   "android",
                   "daijishou",
@@ -482,7 +482,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:51:53.948Z",
+    "last_updated": "2026-11-29T13:11:45.978Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources for Anbernic consoles (links, CFW...)",
