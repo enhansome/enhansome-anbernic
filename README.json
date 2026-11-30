@@ -264,7 +264,7 @@
                 "open_issues": 160,
                 "owner": "TapiocaFox",
                 "repo": "Daijishou",
-                "stars": 2004,
+                "stars": 2002,
                 "topics": [
                   "android",
                   "daijishou",
@@ -437,7 +437,7 @@
                 "language": "Assembly",
                 "license": null,
                 "last_commit": "2026-10-01T16:50:53Z",
-                "open_issues": 3,
+                "open_issues": 5,
                 "owner": "VitorVilela7",
                 "repo": "fastrom",
                 "stars": 307,
@@ -482,7 +482,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:11:45.978Z",
+    "last_updated": "2026-11-30T15:11:50.855Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources for Anbernic consoles (links, CFW...)",
